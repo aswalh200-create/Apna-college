@@ -1,0 +1,10 @@
+{
+  "name": "Remix Smart Classroom AI",
+  "description": "Automated classroom intelligence platform with schedule-aware course identification, manual recording safety controls, speech transcription, AI lecture summaries, smart notes generation, and student lecture archive.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
